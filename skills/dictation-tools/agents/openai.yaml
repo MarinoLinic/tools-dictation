@@ -1,0 +1,6 @@
+interface:
+  display_name: "Dictation Tools"
+  short_description: "Set up push-to-talk dictation for T3 Code and Codex"
+  default_prompt: "Use $dictation-tools to set up or troubleshoot my dictation helper."
+policy:
+  allow_implicit_invocation: true
